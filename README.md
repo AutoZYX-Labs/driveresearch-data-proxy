@@ -1,14 +1,14 @@
 # driveresearch-data-proxy
 
-Thin GitHub Pages site bound to `data.driveresearch.tech`. It embeds the live Hugging Face Space at `https://autozyx-nds-statistics-platform.hf.space/` in a full-viewport iframe, so users land on a branded DRIVEResearch URL while still viewing the live platform.
+GitHub Pages serves the DRIVEResearch navigation and embeds the live statistics dashboard below it. The root page starts in Chinese. `/en.html` opens English. Each page links directly to the main website, Scenario Platform and Typical Scenario Library in the same language.
 
 ## Why this exists
 
-The live dashboard is hosted on Hugging Face Spaces. This repo is the smallest possible GitHub Pages site that:
+The live dashboard runs on Hugging Face Spaces. This site
 
 1. Owns `data.driveresearch.tech` (via `CNAME` + Let's Encrypt on GH Pages).
-2. Embeds the actual dashboard via iframe.
-3. Falls back to a direct redirect if the iframe fails to load within 15 s.
+2. Passes the language, page and supported section anchor to the dashboard. The embedded `portal=dr` layout uses the website typography and removes the second masthead.
+3. Waits for the dashboard readiness message from the configured frame and origin. After 18 seconds the visitor may retry or use a direct link without losing the top navigation.
 
 ## DNS setup (Cloudflare)
 
@@ -28,11 +28,14 @@ Then in this repo's GitHub Settings -> Pages:
 
 ## When the upstream Space URL changes
 
-Edit the `src=` in `index.html` and commit. Everything else stays the same.
+Change `provider` in `statistics.js` and the direct and no-script links on both language pages. Keep the approved `postMessage` origin and the dashboard message format in sync. Verify a normal load, a slow load, the Q&A page, the language switch and a return to the city section.
 
 ## Canonical links
 
-- Main site: <https://driveresearch.tech/>
+- [Main site](https://driveresearch.tech/)
+- [Data Statistics](https://data.driveresearch.tech/)
+- [Scenario Platform](https://scenario.driveresearch.tech/)
+- [Typical Scenario Library](https://driveresearch.tech/scenarios/)
 - Upstream dashboard: <https://autozyx-nds-statistics-platform.hf.space/>
 - HF Space admin/viewer: <https://huggingface.co/spaces/AutoZYX/nds-statistics-platform>
 - Dashboard source: <https://github.com/AutoZYX-Labs/NDS-Statistics-Platform>

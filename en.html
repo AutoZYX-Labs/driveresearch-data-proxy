@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>Data Statistics · DRIVEResearch</title>
+<meta name="description" content="Explore aerial data by city, road type, time and driving conditions. View coverage, sample images and recent updates.">
+<meta property="og:title" content="Data Statistics · DRIVEResearch">
+<meta property="og:description" content="Explore aerial data by city, road type, time and driving conditions. View coverage, sample images and recent updates.">
+<meta property="og:url" content="https://data.driveresearch.tech/en.html">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://data.driveresearch.tech/brand/logo-square.png">
+<link rel="canonical" href="https://data.driveresearch.tech/en.html">
+<link rel="alternate" href="https://data.driveresearch.tech/" hreflang="zh-CN">
+<link rel="alternate" href="https://data.driveresearch.tech/en.html" hreflang="en">
+<link rel="alternate" href="https://data.driveresearch.tech/" hreflang="x-default">
+<link rel="icon" href="brand/logo-square.png" type="image/png">
+<link rel="stylesheet" href="brand/platforms.css?v=20261222a">
+<script defer src="brand/platforms.js?v=20261222a"></script>
+<link rel="stylesheet" href="statistics.css?v=20261222a">
+<script defer src="statistics.js?v=20261222a"></script>
+</head>
+<body>
+<a href="#content" class="dr-skip">Skip to content</a>
+<nav class="dr-bar" aria-label="Main navigation" data-platform="data">
+  <div class="dr-inner dr-wrap">
+    <a href="https://driveresearch.tech/en.html" class="dr-mark"><img src="brand/logo-white.png" alt="驭研科技 DRIVEResearch"></a>
+    <ul class="dr-menu" id="site-menu">
+      <li><a href="https://driveresearch.tech/en.html">Home</a></li>
+      <li><a href="https://data.driveresearch.tech/en.html" aria-current="page">Data Statistics</a></li>
+      <li><a href="https://scenario.driveresearch.tech/en.html">Scenario Platform</a></li>
+      <li><a href="https://driveresearch.tech/scenarios/en.html">Typical Scenario Library</a></li>
+      <li><a href="https://driveresearch.tech/en.html#contact">Contact</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <a href="./" lang="zh-CN" hreflang="zh-CN" >中文</a>
+      <a href="en.html" lang="en" hreflang="en" aria-current="page">EN</a>
+    </div>
+    <button class="dr-toggle" type="button" aria-label="Toggle menu" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<main id="content" tabindex="-1">
+  <section class="status dr-wrap" aria-live="polite">
+    <div class="lead">
+      <div><h1>Data Statistics</h1><p>数据统计平台</p></div>
+      <p>Explore aerial data by city, road type, time and driving conditions. View coverage, sample images and recent updates.</p>
+    </div>
+    <div class="wait"><p id="progress">Loading aerial data…</p>
+      <div id="retry" hidden>
+        <button type="button">Reload</button>
+        <a href="https://autozyx-nds-statistics-platform.hf.space/?lang=en" target="_blank" rel="noopener">Open the dashboard separately ↗</a>
+      </div>
+      <noscript><a href="https://autozyx-nds-statistics-platform.hf.space/?lang=en">Enable JavaScript to open the dashboard</a></noscript>
+    </div>
+  </section>
+  <iframe id="dash" title="Data Statistics" allow="fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</main>
+</body>
+</html>

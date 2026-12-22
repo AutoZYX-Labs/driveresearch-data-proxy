@@ -1,44 +1,60 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-CN">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NDS Statistics Platform · DRIVEResearch</title>
-  <meta name="description" content="DRIVEResearch naturalistic driving dataset statistics dashboard — city, road type, time-of-day and ODD-tag coverage.">
-  <meta property="og:title" content="NDS Statistics Platform · DRIVEResearch">
-  <meta property="og:description" content="DRIVEResearch naturalistic driving dataset statistics dashboard — city, road type, time-of-day and ODD-tag coverage.">
-  <meta property="og:image" content="https://driveresearch.tech/images/logo-square.png">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://data.driveresearch.tech/">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="https://driveresearch.tech/images/logo-square.png" type="image/png">
-  <link rel="canonical" href="https://data.driveresearch.tech/">
-  <style>
-    html, body { margin: 0; padding: 0; height: 100%; background: #0f1923; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Noto Sans SC', sans-serif; }
-    iframe { border: 0; width: 100%; height: 100%; display: block; }
-    #loading { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; color: #faf9f5; pointer-events: none; z-index: 1; }
-    #loading .spinner { width: 36px; height: 36px; border: 3px solid rgba(255,255,255,0.15); border-top-color: #c85a3a; border-radius: 50%; animation: spin 0.9s linear infinite; }
-    #loading span { margin-left: 12px; font-size: 14px; letter-spacing: 0.5px; opacity: 0.8; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    iframe.ready + #loading { display: none; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>数据统计平台 · DRIVEResearch</title>
+<meta name="description" content="按城市、道路类型、时段与交通条件查看驭研航测数据，浏览采集地点、场景分布和代表画面。">
+<meta property="og:title" content="数据统计平台 · DRIVEResearch">
+<meta property="og:description" content="按城市、道路类型、时段与交通条件查看驭研航测数据，浏览采集地点、场景分布和代表画面。">
+<meta property="og:url" content="https://data.driveresearch.tech/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://data.driveresearch.tech/brand/logo-square.png">
+<link rel="canonical" href="https://data.driveresearch.tech/">
+<link rel="alternate" href="https://data.driveresearch.tech/" hreflang="zh-CN">
+<link rel="alternate" href="https://data.driveresearch.tech/en.html" hreflang="en">
+<link rel="alternate" href="https://data.driveresearch.tech/" hreflang="x-default">
+<link rel="icon" href="brand/logo-square.png" type="image/png">
+<link rel="stylesheet" href="brand/platforms.css?v=20261222a">
+<script defer src="brand/platforms.js?v=20261222a"></script>
+<link rel="stylesheet" href="statistics.css?v=20261222a">
+<script defer src="statistics.js?v=20261222a"></script>
 </head>
 <body>
-  <iframe
-    id="dash"
-    src="https://autozyx-nds-statistics-platform.hf.space/?embed=true&embed_options=show_toolbar,light_theme&utm_source=driveresearch.tech"
-    title="DRIVEResearch NDS Statistics Platform"
-    allow="fullscreen"
-    onload="this.classList.add('ready')"></iframe>
-  <div id="loading"><div class="spinner"></div><span>Loading live dashboard…</span></div>
-  <script>
-    // Fallback: if iframe fails to load within 15s, redirect to the bare app.
-    setTimeout(function () {
-      var f = document.getElementById('dash');
-      if (!f.classList.contains('ready')) {
-        window.location.replace('https://autozyx-nds-statistics-platform.hf.space/');
-      }
-    }, 15000);
-  </script>
+<a href="#content" class="dr-skip">跳到正文</a>
+<nav class="dr-bar" aria-label="主导航" data-platform="data">
+  <div class="dr-inner dr-wrap">
+    <a href="https://driveresearch.tech/" class="dr-mark"><img src="brand/logo-white.png" alt="驭研科技 DRIVEResearch"></a>
+    <ul class="dr-menu" id="site-menu">
+      <li><a href="https://driveresearch.tech/">官网首页</a></li>
+      <li><a href="https://data.driveresearch.tech/" aria-current="page">数据统计平台</a></li>
+      <li><a href="https://scenario.driveresearch.tech/">场景平台</a></li>
+      <li><a href="https://driveresearch.tech/scenarios/">典型场景库</a></li>
+      <li><a href="https://driveresearch.tech/#contact">联系我们</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="语言">
+      <a href="./" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a>
+      <a href="en.html" lang="en" hreflang="en" >EN</a>
+    </div>
+    <button class="dr-toggle" type="button" aria-label="切换菜单" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+<main id="content" tabindex="-1">
+  <section class="status dr-wrap" aria-live="polite">
+    <div class="lead">
+      <div><h1>数据统计平台</h1><p>Data Statistics</p></div>
+      <p>按城市、道路类型、时段与交通条件查看驭研航测数据，浏览采集地点、场景分布和代表画面。</p>
+    </div>
+    <div class="wait"><p id="progress">正在载入航测数据…</p>
+      <div id="retry" hidden>
+        <button type="button">重新载入</button>
+        <a href="https://autozyx-nds-statistics-platform.hf.space/?lang=zh" target="_blank" rel="noopener">单独打开统计看板 ↗</a>
+      </div>
+      <noscript><a href="https://autozyx-nds-statistics-platform.hf.space/?lang=zh">启用 JavaScript 查看完整统计看板</a></noscript>
+    </div>
+  </section>
+  <iframe id="dash" title="数据统计平台" allow="fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</main>
 </body>
 </html>
