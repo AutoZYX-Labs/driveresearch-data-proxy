@@ -16,18 +16,30 @@
 <link rel="alternate" href="https://data.driveresearch.tech/en.html" hreflang="en">
 <link rel="alternate" href="https://data.driveresearch.tech/" hreflang="x-default">
 <link rel="icon" href="brand/logo-square.png" type="image/png">
-<link rel="stylesheet" href="brand/platforms.css?v=20261223b">
-<script defer src="brand/platforms.js?v=20261223b"></script>
+<link rel="stylesheet" href="brand/platforms.css?v=20261223c">
+<script defer src="brand/platforms.js?v=20261223c"></script>
 <link rel="stylesheet" href="statistics.css?v=20261223b">
 <script defer src="statistics.js?v=20261223b"></script>
 </head>
 <body>
 <a href="#content" class="dr-skip">跳到正文</a>
-<nav class="dr-bar" aria-label="主导航" data-platform="data">
+<nav class="dr-bar" id="nav" aria-label="主导航" data-platform="data">
   <div class="dr-inner dr-wrap">
-    <a href="https://driveresearch.tech/" class="dr-mark"><img src="brand/logo-blue.png" alt="驭研科技 DRIVEResearch"></a>
+    <a href="https://driveresearch.tech/" class="dr-mark" aria-label="驭研科技首页"><img src="brand/logo-blue.png" alt="驭研科技"></a>
     <ul class="dr-menu" id="site-menu">
-      <li><a href="https://driveresearch.tech/">官网首页</a></li>
+      <li>
+        <details class="nav-explore">
+          <summary>了解驭研<svg aria-hidden="true" viewBox="0 0 12 8" width="12" height="8"><path d="m1 1 5 5 5-5"/></svg></summary>
+          <ul>
+            <li><a href="https://driveresearch.tech/#overview">数据概览</a></li>
+            <li><a href="https://driveresearch.tech/#framework">评价框架</a></li>
+            <li><a href="https://driveresearch.tech/#data">自然驾驶数据</a></li>
+            <li><a href="https://driveresearch.tech/#datasets">开源数据集</a></li>
+            <li><a href="https://driveresearch.tech/#applications">应用领域</a></li>
+            <li><a href="https://driveresearch.tech/#about">关于我们</a></li>
+          </ul>
+        </details>
+      </li>
       <li><a href="https://data.driveresearch.tech/" aria-current="page">数据统计平台</a></li>
       <li><a href="https://scenario.driveresearch.tech/">场景平台</a></li>
       <li><a href="https://driveresearch.tech/scenarios/">典型场景库</a></li>
@@ -35,7 +47,7 @@
     </ul>
     <div class="lang-switch" role="group" aria-label="语言">
       <a href="./" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a>
-      <a href="en.html" lang="en" hreflang="en" >EN</a>
+      <a href="en.html" lang="en" hreflang="en">EN</a>
     </div>
     <button class="dr-toggle" type="button" aria-label="切换菜单" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
   </div>

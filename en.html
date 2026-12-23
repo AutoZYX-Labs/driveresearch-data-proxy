@@ -16,25 +16,37 @@
 <link rel="alternate" href="https://data.driveresearch.tech/en.html" hreflang="en">
 <link rel="alternate" href="https://data.driveresearch.tech/" hreflang="x-default">
 <link rel="icon" href="brand/logo-square.png" type="image/png">
-<link rel="stylesheet" href="brand/platforms.css?v=20261223b">
-<script defer src="brand/platforms.js?v=20261223b"></script>
+<link rel="stylesheet" href="brand/platforms.css?v=20261223c">
+<script defer src="brand/platforms.js?v=20261223c"></script>
 <link rel="stylesheet" href="statistics.css?v=20261223b">
 <script defer src="statistics.js?v=20261223b"></script>
 </head>
 <body>
 <a href="#content" class="dr-skip">Skip to content</a>
-<nav class="dr-bar" aria-label="Main navigation" data-platform="data">
+<nav class="dr-bar" id="nav" aria-label="Main navigation" data-platform="data">
   <div class="dr-inner dr-wrap">
-    <a href="https://driveresearch.tech/en.html" class="dr-mark"><img src="brand/logo-blue.png" alt="驭研科技 DRIVEResearch"></a>
+    <a href="https://driveresearch.tech/en.html" class="dr-mark" aria-label="DRIVEResearch home"><img src="brand/logo-blue.png" alt="DRIVEResearch"></a>
     <ul class="dr-menu" id="site-menu">
-      <li><a href="https://driveresearch.tech/en.html">Home</a></li>
+      <li>
+        <details class="nav-explore">
+          <summary>About DRIVEResearch<svg aria-hidden="true" viewBox="0 0 12 8" width="12" height="8"><path d="m1 1 5 5 5-5"/></svg></summary>
+          <ul>
+            <li><a href="https://driveresearch.tech/en.html#overview">Data overview</a></li>
+            <li><a href="https://driveresearch.tech/en.html#framework">Evaluation framework</a></li>
+            <li><a href="https://driveresearch.tech/en.html#data">Naturalistic driving data</a></li>
+            <li><a href="https://driveresearch.tech/en.html#datasets">Open datasets</a></li>
+            <li><a href="https://driveresearch.tech/en.html#applications">Applications</a></li>
+            <li><a href="https://driveresearch.tech/en.html#about">About us</a></li>
+          </ul>
+        </details>
+      </li>
       <li><a href="https://data.driveresearch.tech/en.html" aria-current="page">Data Statistics</a></li>
       <li><a href="https://scenario.driveresearch.tech/en.html">Scenario Platform</a></li>
       <li><a href="https://driveresearch.tech/scenarios/en.html">Typical Scenario Library</a></li>
       <li><a href="https://driveresearch.tech/en.html#contact">Contact</a></li>
     </ul>
     <div class="lang-switch" role="group" aria-label="Language">
-      <a href="./" lang="zh-CN" hreflang="zh-CN" >中文</a>
+      <a href="./" lang="zh-CN" hreflang="zh-CN">中文</a>
       <a href="en.html" lang="en" hreflang="en" aria-current="page">EN</a>
     </div>
     <button class="dr-toggle" type="button" aria-label="Toggle menu" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
