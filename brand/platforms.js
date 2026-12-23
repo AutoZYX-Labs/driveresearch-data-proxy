@@ -33,5 +33,5 @@
   document.addEventListener('focusin', e => { if (!nav.contains(e.target)) menuOpen(false); });
   window.addEventListener('blur', () => menuOpen(false));
   window.addEventListener('pageshow', () => menuOpen(false));
-  matchMedia('(max-width:900px)').addEventListener('change', () => menuOpen(false));
+  matchMedia('(max-width:940px)').addEventListener('change', () => menuOpen(false));
 })();
